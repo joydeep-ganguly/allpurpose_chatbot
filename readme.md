@@ -127,7 +127,3 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 - [LangChain](https://github.com/hwchase17/langchain)
 - [Streamlit](https://streamlit.io/)
 - [FAISS](https://github.com/facebookresearch/faiss)
-
----
-
-Let me know if you need further modifications!
