@@ -1,5 +1,7 @@
 # All-Purpose Chatbot with RAG and Tool Integration
 
+![alt text](./streamlit.jpg)
+
 ## This repository contains an all-purpose chatbot built using **LangChain**, **Streamlit**, and **FAISS**. The chatbot supports **retrieval-augmented generation (RAG)**, allowing users to upload PDFs, retrieve contextually relevant information, and interact with various tools like a calculator, stock price fetcher, and web search.
 
 ## Features
